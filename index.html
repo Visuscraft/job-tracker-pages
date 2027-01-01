@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
-  <title>AHS Job Tracker — 20261231-154113 UTC</title>
+  <title>AHS Job Tracker — 20270101-210527 UTC</title>
   <style>
     :root {
       color-scheme: light;
@@ -210,6 +210,17 @@
       gap: .75rem;
       padding-top: .8rem;
     }
+    .checkbox-label {
+      display: flex;
+      align-items: center;
+      gap: .6rem;
+      min-height: 2.85rem;
+    }
+    .checkbox-label input {
+      width: 1.15rem;
+      min-height: 1.15rem;
+      margin: 0;
+    }
     .clear-button {
       min-height: 2.85rem;
       border: 1px solid var(--accent);
@@ -358,12 +369,12 @@
       <h1>AHS Job Tracker</h1>
       <ul class="hero__meta" aria-label="Digest details">
         <li>2 new jobs</li>
-        <li>5★ 0 · 4★ 0 · 3★ 0 · 2★ 0 · 1★ 1 · 0★ 1</li>
-        <li>Generated December 31, 2026 at 15:41 UTC</li>
+        <li>5★ 0 · 4★ 0 · 3★ 0 · 2★ 0 · 1★ 0 · 0★ 2</li>
+        <li>Generated January 01, 2027 at 21:05 UTC</li>
       </ul>
     </header>
 
-    <p class="page-nav">You are viewing the newest jobs page, published December 31, 2026 at 15:41 UTC. Older notifications link to their own dated snapshot. <a href="https://visuscraft.github.io/job-tracker-pages/archive/">Browse all dated archive pages</a>.</p>
+    <p class="page-nav">You are viewing the newest jobs page, published January 01, 2027 at 21:05 UTC. Older notifications link to their own dated snapshot. <a href="https://visuscraft.github.io/job-tracker-pages/archive/">Browse all dated archive pages</a>.</p>
     <section aria-labelledby="summary-title">
       <h2 class="section-title" id="summary-title">Dashboard summary</h2>
       <div class="summary-grid">
@@ -406,38 +417,20 @@
       <details class="filter-panel">
         <summary><span>Filters &amp; sort</span></summary>
         <div class="filter-grid">
-          <label for="department-filter">
-            Department
-            <select id="department-filter">
-              <option value="">All departments</option>
-            </select>
-          </label>
-          <label for="role-filter">
-            Role
-            <select id="role-filter">
-              <option value="">All roles</option>
-            </select>
-          </label>
-          <label for="location-filter">
-            Location
-            <select id="location-filter">
-              <option value="">All locations</option>
-            </select>
-          </label>
-          <label for="type-filter" id="type-filter-group">
-            Job type
-            <select id="type-filter">
-              <option value="">All types</option>
-            </select>
-          </label>
           <label for="sort-select">
             Sort by
             <select id="sort-select">
               <option value="closing-asc">Closing date (soonest)</option>
               <option value="closing-desc">Closing date (latest)</option>
+              <option value="priority-desc">Priority (highest first)</option>
+              <option value="priority-asc">Priority (lowest first)</option>
               <option value="title-asc">Title (A-Z)</option>
               <option value="department-asc">Department (A-Z)</option>
             </select>
+          </label>
+          <label class="checkbox-label" for="hide-expired">
+            <input id="hide-expired" type="checkbox">
+            Hide expired jobs
           </label>
           <button class="clear-button" id="clear-filters" type="button">Clear filters</button>
         </div>
@@ -450,40 +443,42 @@
 
     <article class="job-card"
       data-job-card
-      data-department="Transition Services Inpatient Coordinator"
+      data-department="Referral, Access, Advice, Placement, Information and Destination South"
       data-role="Registered Nurse"
       data-type="Registered Nurse"
-      data-location="Peter Lougheed Centre"
-      data-priority="1"
-      data-closing-iso="2027-01-11"
-      data-search="Registered Nurse Transition Services Inpatient Coordinator 11-JAN-2027 $44.56 - $60.98 Registered Nurse Peter Lougheed Centre 610968 1.00 Regular Full Time">
-      <div class="job-card__content">
-        <p class="job-card__eyebrow"><mark>Transition</mark> Services Inpatient Coordinator</p>
-        <p class="job-card__priority">★ · Priority 1</p>
-        <h3>Registered Nurse</h3>
-        <ul class="job-card__meta"><li><span>Department</span><mark>Transition</mark> Services Inpatient Coordinator</li><li><span>Location</span>Peter Lougheed Centre</li><li><span>Closes</span><span class="job-card__closes-value" data-closing-value>11-JAN-2027</span><span class="job-card__closes-status" data-closing-status>Closes in 11 days</span></li><li><span>Employment</span>1.00 · Regular Full Time</li><li><span>Classification</span>Registered Nurse</li></ul>
-        <div class="job-card__tags"><span class="job-card__tag">Job ID: 610968</span><span class="job-card__tag">Salary: $44.56 - $60.98</span></div>
-      </div>
-      <a class="job-card__action" href="https://careers.albertahealthservices.ca/jobs/registered-nurse-610968" rel="noopener external" aria-label="View job on the AHS careers site: Registered Nurse">View job</a>
-    </article>
-    <article class="job-card"
-      data-job-card
-      data-department="Home Care Seniors Central"
-      data-role="Registered Nurse"
-      data-type="Registered Nurse"
-      data-location="Northwest Centre 1"
+      data-location="EMS Headquarters - Calgary"
       data-priority="0"
       data-closing-iso="2027-01-11"
-      data-search="Registered Nurse Home Care Seniors Central 11-JAN-2027 $44.56 - $60.98 Registered Nurse Northwest Centre 1 610938 0.00 Casual/Relief">
+      data-search="Registered Nurse Referral, Access, Advice, Placement, Information and Destination South 11-JAN-2027 $44.56 - $60.98 Registered Nurse EMS Headquarters - Calgary 611147 0.61 Regular Part Time">
       <div class="job-card__content">
-        <p class="job-card__eyebrow">Home Care Seniors Central</p>
+        <p class="job-card__eyebrow">Referral, Access, Advice, Placement, Information and Destination South</p>
         <p class="job-card__priority">No stars · Priority 0</p>
         <h3>Registered Nurse</h3>
-        <ul class="job-card__meta"><li><span>Department</span>Home Care Seniors Central</li><li><span>Location</span>Northwest Centre 1</li><li><span>Closes</span><span class="job-card__closes-value" data-closing-value>11-JAN-2027</span><span class="job-card__closes-status" data-closing-status>Closes in 11 days</span></li><li><span>Employment</span>0.00 · Casual/Relief</li><li><span>Classification</span>Registered Nurse</li></ul>
-        <div class="job-card__tags"><span class="job-card__tag">Job ID: 610938</span><span class="job-card__tag">Salary: $44.56 - $60.98</span></div>
+        <ul class="job-card__meta"><li><span>Department</span>Referral, Access, Advice, Placement, Information and Destination South</li><li><span>Location</span>EMS Headquarters - Calgary</li><li><span>Closes</span><span class="job-card__closes-value" data-closing-value>11-JAN-2027</span><span class="job-card__closes-status" data-closing-status>Closes in 10 days</span></li><li><span>Employment</span>0.61 · Regular Part Time</li><li><span>Classification</span>Registered Nurse</li></ul>
+        <div class="job-card__tags"><span class="job-card__tag">Job ID: 611147</span><span class="job-card__tag">Salary: $44.56 - $60.98</span></div>
       </div>
-      <a class="job-card__action" href="https://careers.albertahealthservices.ca/jobs/registered-nurse-610938" rel="noopener external" aria-label="View job on the AHS careers site: Registered Nurse">View job</a>
+      <a class="job-card__action" href="https://careers.albertahealthservices.ca/jobs/registered-nurse-611147" rel="noopener external" aria-label="View job on the AHS careers site: Registered Nurse">View job</a>
     </article>
+
+    <article class="job-card"
+      data-job-card
+      data-department="Day Surgery, 24hour Short Stay"
+      data-role="Registered Nurse"
+      data-type="Registered Nurse"
+      data-location="Rockyview General Hospital"
+      data-priority="0"
+      data-closing-iso="2027-01-11"
+      data-search="Registered Nurse Day Surgery, 24hour Short Stay 11-JAN-2027 $44.56 - $60.98 Registered Nurse Rockyview General Hospital 611181 0.66 Regular Part Time">
+      <div class="job-card__content">
+        <p class="job-card__eyebrow">Day Surgery, 24hour Short Stay</p>
+        <p class="job-card__priority">No stars · Priority 0</p>
+        <h3>Registered Nurse</h3>
+        <ul class="job-card__meta"><li><span>Department</span>Day Surgery, 24hour Short Stay</li><li><span>Location</span>Rockyview General Hospital</li><li><span>Closes</span><span class="job-card__closes-value" data-closing-value>11-JAN-2027</span><span class="job-card__closes-status" data-closing-status>Closes in 10 days</span></li><li><span>Employment</span>0.66 · Regular Part Time</li><li><span>Classification</span>Registered Nurse</li></ul>
+        <div class="job-card__tags"><span class="job-card__tag">Job ID: 611181</span><span class="job-card__tag">Salary: $44.56 - $60.98</span></div>
+      </div>
+      <a class="job-card__action" href="https://careers.albertahealthservices.ca/jobs/registered-nurse-611181" rel="noopener external" aria-label="View job on the AHS careers site: Registered Nurse">View job</a>
+    </article>
+
       </div>
       <p class="empty-state" id="empty-state" hidden>No jobs match the current filters.</p>
     </section>
@@ -499,11 +494,7 @@
       const cards = Array.from(document.querySelectorAll("[data-job-card]"));
       const jobList = document.getElementById("job-list");
       const search = document.getElementById("job-search");
-      const departmentFilter = document.getElementById("department-filter");
-      const roleFilter = document.getElementById("role-filter");
-      const locationFilter = document.getElementById("location-filter");
-      const typeFilter = document.getElementById("type-filter");
-      const typeGroup = document.getElementById("type-filter-group");
+      const hideExpired = document.getElementById("hide-expired");
       const typeSummaryCard = document.getElementById("type-summary-card");
       const sortSelect = document.getElementById("sort-select");
       const resultCount = document.getElementById("result-count");
@@ -538,15 +529,6 @@
           list.append(item);
         });
       };
-      const fillSelect = (select, rows) => {
-        rows.forEach(([label, count]) => {
-          const option = document.createElement("option");
-          option.value = label;
-          option.textContent = `${label} (${count})`;
-          select.append(option);
-        });
-      };
-
       // Compute each card's days-to-close once, and colour-code its closing
       // date: red when closed or closing within 2 days, yellow at 3-5 days,
       // and green otherwise (including postings without a parseable date).
@@ -575,6 +557,7 @@
           }
         }
         card.dataset.expiryBucket = bucket;
+        card.dataset.expired = String(daysRemaining !== null && daysRemaining < 0);
         const closesValue = card.querySelector(".job-card__closes-value");
         if (closesValue) {
           closesValue.classList.add(colorClass);
@@ -599,21 +582,13 @@
         }
       });
 
-      const departments = sortedCounts(cards, "department");
-      const roles = sortedCounts(cards, "role");
       const locations = sortedCounts(cards, "location");
       const types = sortedCounts(cards, "type");
       const hasReliableTypes = cards.length > 0 && cards.every((card) => clean(card.dataset.type));
-      fillSelect(departmentFilter, departments);
-      fillSelect(roleFilter, roles);
-      fillSelect(locationFilter, locations);
-      fillSelect(typeFilter, types);
       if (!locations.length) {
         document.getElementById("location-summary-card").hidden = true;
-        locationFilter.closest("label").hidden = true;
       }
       if (!hasReliableTypes || !types.length) {
-        typeGroup.hidden = true;
         typeSummaryCard.hidden = true;
       }
 
@@ -663,25 +638,24 @@
       const SORTERS = {
         "closing-asc": (a, b) => compareClosing(a, b, 1),
         "closing-desc": (a, b) => compareClosing(a, b, -1),
+        "priority-desc": (a, b) => Number(b.dataset.priority) - Number(a.dataset.priority)
+          || compareClosing(a, b, 1),
+        "priority-asc": (a, b) => Number(a.dataset.priority) - Number(b.dataset.priority)
+          || compareClosing(a, b, 1),
         "title-asc": (a, b) => clean(a.dataset.role).localeCompare(clean(b.dataset.role)),
         "department-asc": (a, b) => clean(a.dataset.department).localeCompare(clean(b.dataset.department)),
       };
 
       const applyFilters = () => {
         const keyword = clean(search.value).toLowerCase();
-        const department = departmentFilter.value;
-        const role = roleFilter.value;
-        const location = locationFilter.value;
-        const type = typeFilter.value;
+        const currentDay = new Date();
+        currentDay.setHours(0, 0, 0, 0);
         const visibleCards = [];
         cards.forEach((card) => {
           const matchesKeyword = !keyword || clean(card.dataset.search).toLowerCase().includes(keyword);
-          const matchesDepartment = !department || card.dataset.department === department;
-          const matchesRole = !role || card.dataset.role === role;
-          const matchesLocation = !location || card.dataset.location === location;
-          const matchesType = !type || card.dataset.type === type;
-          const matches = matchesKeyword && matchesDepartment && matchesRole
-            && matchesLocation && matchesType;
+          const closingIso = clean(card.dataset.closingIso);
+          const isExpired = Boolean(closingIso) && new Date(`${closingIso}T00:00:00`) < currentDay;
+          const matches = matchesKeyword && (!hideExpired.checked || !isExpired);
           card.hidden = !matches;
           if (matches) visibleCards.push(card);
         });
@@ -700,16 +674,13 @@
         renderPrioritySummary(visibleCards);
       };
 
-      [search, departmentFilter, roleFilter, locationFilter, typeFilter, sortSelect].forEach((control) => {
+      [search, hideExpired, sortSelect].forEach((control) => {
         control.addEventListener("input", applyFilters);
         control.addEventListener("change", applyFilters);
       });
       clearButton.addEventListener("click", () => {
         search.value = "";
-        departmentFilter.value = "";
-        roleFilter.value = "";
-        locationFilter.value = "";
-        typeFilter.value = "";
+        hideExpired.checked = false;
         sortSelect.value = "closing-asc";
         applyFilters();
         search.focus();
